@@ -183,7 +183,7 @@ snippet:
     templates as additional attribute `info`. The fields and services this
     object provides to the template are described in the Javadoc
     documentation at
-    [https://github.com/PeterVranken/ST4ForOctave/blob/master/doc/dataModel/index.html](https://htmlpreview.github.io/?https://github.com/PeterVranken/ST4ForOctave/blob/master/doc/dataModel/index.html) or
+    [GitHub pages](https://PeterVranken.github.io/ST4ForOctave) or
     <https://svn.code.sf.net/p/stringtemplate-for-octave/code/trunk/doc/dataModel/index.html>.
     Consider this Javadoc as the manual of the info object.
     (If these links shouldn't work in your browser then you can try
